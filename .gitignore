@@ -1,0 +1,8 @@
+# Yiga public site — publish ONLY the web page, never anything else.
+# Belt-and-suspenders: even if a file ever lands in this folder by mistake,
+# git will refuse to push it. Keys and private data live OUTSIDE this folder
+# and can never reach the public repo.
+*
+!index.html
+!.nojekyll
+!.gitignore
